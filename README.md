@@ -22,6 +22,10 @@ instead (for local testing); if `/output` is not writable and
 `OUTPUT_DIR` is unset, it falls back to `./output`. The entry is
 asserted to be 1-180 characters before writing. Standard library only.
 
+Verified 2026-12-26: two runs with separate `OUTPUT_DIR` temp dirs
+produced byte-identical `entry.txt` (141 chars, SHA-256
+`9a321e311b507120328d7e26e942e25f3c4605dfb83ff5533a7591e00817c832`).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
